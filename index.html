@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Floating Media Controller Bridge browser extension.">
+  <meta name="robots" content="index,follow">
+  <title>Privacy Policy – Floating Media Controller Bridge</title>
+  <style>
+    :root { color-scheme: light; --ink:#1d2733; --muted:#5d6876; --line:#e3e8ee; --accent:#087ea4; --bg:#f5f7fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { width:min(860px, calc(100% - 32px)); margin:48px auto; padding:clamp(24px,5vw,52px); background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 36px rgba(20,35,50,.06); }
+    h1 { margin:0 0 4px; font-size:clamp(1.8rem,4vw,2.35rem); line-height:1.2; letter-spacing:-.03em; }
+    .subtitle { margin:0 0 8px; color:var(--muted); font-size:1.05rem; }
+    .updated { margin:0 0 32px; color:var(--muted); font-size:.92rem; }
+    h2 { margin:30px 0 8px; padding-top:18px; border-top:1px solid var(--line); font-size:1.22rem; }
+    p { margin:8px 0 14px; }
+    ul { margin:8px 0 18px; padding-left:24px; }
+    li { margin:4px 0; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Floating Media Controller Bridge</p>
+  <p class="updated">Last Updated: December 12, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>Floating Media Controller Bridge is a browser extension that connects supported browser media players with the Floating Media Controller Windows desktop application.</p>
+  <p>We respect user privacy and limit information processing to what is necessary for the extension's functionality.</p>
+
+  <h2>2. Information Collected</h2>
+  <p>When media is detected in a browser tab, the extension accesses:</p>
+  <ul>
+    <li>Website URL and page title.</li>
+    <li>Media title and artist, when provided by the website.</li>
+    <li>Playback status, current position and duration.</li>
+    <li>Volume and mute status.</li>
+    <li>Previous/next playback availability.</li>
+    <li>Album artwork or video thumbnail URLs.</li>
+    <li>Website favicon.</li>
+  </ul>
+  <p>The extension does not intentionally collect passwords, authentication credentials, financial information, health information, private messages or precise location.</p>
+  <p>It does not record or download the actual audio or video streams.</p>
+
+  <h2>3. How Information Is Used</h2>
+  <p>The information is used exclusively to:</p>
+  <ul>
+    <li>Display media-playing browser tabs in the Windows desktop widget.</li>
+    <li>Identify the corresponding media source.</li>
+    <li>Synchronize playback information.</li>
+    <li>Execute user-requested play, pause, seek, volume, mute and skip commands.</li>
+  </ul>
+
+  <h2>4. Information Sharing</h2>
+  <p>The extension communicates with the locally installed Floating Media Controller Windows application through a WebSocket connection on the user's own computer (<code>127.0.0.1:47321</code>).</p>
+  <p>The browser extension does not upload the collected media-tab information to developer-operated remote servers or advertising and analytics services.</p>
+  <p>Artwork and thumbnail URLs may be passed to the desktop application so that it can display the relevant images. The application may request these images from their original hosting websites.</p>
+
+  <h2>5. Data Storage and Retention</h2>
+  <p>The extension maintains media-tab information in memory while the browser is running.</p>
+  <p>It does not maintain a remote browsing-history database or upload media information to a cloud storage service.</p>
+  <p>User-selected volume and mute preferences may be temporarily maintained in the current website's session storage to restore them during same-site page navigation.</p>
+
+  <h2>6. Security</h2>
+  <p>Communication between the extension and its desktop companion is restricted to the local loopback address on the user's computer.</p>
+  <p>The extension does not intentionally transmit media-tab information to remote developer-operated servers.</p>
+
+  <h2>7. Advertising and Analytics</h2>
+  <p>The extension does not include advertising, tracking pixels or third-party analytics services.</p>
+  <p>User information is not sold or used for personalized advertising.</p>
+
+  <h2>8. User Control</h2>
+  <p>Users can disable or uninstall the browser extension at any time.</p>
+  <p>Removing the extension stops its browser-side media detection and communication with the desktop application.</p>
+
+  <h2>9. Contact</h2>
+  <p>For questions or concerns regarding this privacy policy, contact the extension developer through the project's official support page:</p>
+  <p><a href="https://github.com/sarthak-panda/FloatingMediaController/issues">GitHub Issues – Floating Media Controller</a></p>
+
+  <h2>10. Chrome Web Store Limited Use Compliance</h2>
+  <p>The use of information accessed through Chrome extension APIs is limited to providing the extension's disclosed media-detection and media-control functionality. Such information is not used or transferred for purposes unrelated to this functionality.</p>
+
+  <footer>Floating Media Controller Bridge · Privacy Policy</footer>
+</main>
+</body>
+</html>
